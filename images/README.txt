@@ -1,0 +1,1 @@
+Place the hospital_m.jpg and tick.jpg image assets here if you have them. The original source currently references local image paths.
